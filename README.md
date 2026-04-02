@@ -67,5 +67,5 @@ Based on the data analysis:
 ### 📬 Contact
 If you have any questions about this analysis, feel free to reach out!
 
-* **LinkedIn:** [Your LinkedIn Profile Link]
-* **Email:** [Your Email Address]
+* **LinkedIn:** www.linkedin.com/in/nitpaul
+* **Email:** aonyendopaul@gmail.com
